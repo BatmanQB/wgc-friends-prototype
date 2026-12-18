@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="84" height="84" viewBox="0 0 84 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-8" y="-8" width="100" height="100"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_0_122_clip_path);height:100%;width:100%"></div></foreignObject><g id="Play Button" data-figma-bg-blur-radius="8">
+<rect width="84" height="84" rx="42" fill="black" fill-opacity="0.1"/>
+<g id="Union">
+<path d="M62 42L30 24.6667V59.3333L62 42Z" fill="white"/>
+<path d="M82 42C82 64.0914 64.0914 82 42 82C19.9086 82 2 64.0914 2 42C2 19.9086 19.9086 2 42 2C64.0914 2 82 19.9086 82 42ZM79.3333 42C79.3333 62.6186 62.6186 79.3333 42 79.3333C21.3814 79.3333 4.66667 62.6186 4.66667 42C4.66667 21.3814 21.3814 4.66667 42 4.66667C62.6186 4.66667 79.3333 21.3814 79.3333 42Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_122_clip_path" transform="translate(8 8)"><rect width="84" height="84" rx="42"/>
+</clipPath></defs>
+</svg>

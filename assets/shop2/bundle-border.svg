@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="506" height="277" viewBox="0 0 506 277" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="bundle border">
+<use xlink:href="#stroke0_0_9481" fill="white" fill-opacity="0.05"/>
+<mask id="stroke1_0_9481" fill="white">
+<use xlink:href="#stroke0_0_9481"/>
+</mask>
+<path d="M0 272V273C0 275.209 1.79085 277 3.99999 277H502C504.209 277 506 275.209 506 273V4C506 1.79086 504.209 0 502 0H501V268C501 270.209 499.209 272 497 272H0Z" stroke-width="2" stroke="white" stroke-opacity="0.1" mask="url(#stroke1_0_9481)"/>
+</g>
+<defs>
+<path id="stroke0_0_9481" d="M0 272H497C499.209 272 501 270.209 501 268V0H502C504.209 0 506 1.79086 506 4V273C506 275.209 504.209 277 502 277H3.99999C1.79085 277 0 275.209 0 273V272Z"/>
+</defs>
+</svg>
